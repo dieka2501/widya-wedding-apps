@@ -288,12 +288,6 @@
     .closing-script { margin: 0; color: var(--sage-deep); font: italic 400 clamp(2.8rem, 8vw, 5rem)/.95 var(--serif); }
     .closing-title { margin: .8rem 0 0; color: var(--ink); font-size: .68rem; font-weight: 500; letter-spacing: .2em; line-height: 1.8; text-transform: uppercase; }
     .closing-heart { margin: .75rem 0 0; color: var(--taupe); font: 400 1.5rem/1 var(--serif); }
-    .closing-photo { position: relative; isolation: isolate; display: grid; min-height: clamp(300px, 54vw, 470px); padding: 1.2rem; place-items: center; overflow: hidden; background: var(--cream); clip-path: polygon(0 0,100% 0,100% 96%,94% 99%,86% 96%,77% 100%,69% 96%,60% 100%,51% 96%,41% 100%,32% 96%,23% 100%,14% 96%,6% 99%,0 96%); }
-    .closing-illustration { position: absolute; z-index: 0; inset: 0; width: 100%; height: 100%; }
-    .photo-placeholder-label { position: relative; z-index: 1; display: grid; gap: .35rem; max-width: min(390px, 90%); padding: 1rem 1.4rem; border: 1px solid rgba(250,248,244,.9); outline: 1px solid rgba(96,108,86,.26); outline-offset: 5px; background: rgba(250,248,244,.88); color: var(--sage-deep); text-align: center; box-shadow: 0 8px 28px rgba(63,64,56,.1); }
-    .photo-placeholder-label span { font-size: .55rem; font-weight: 500; letter-spacing: .19em; text-transform: uppercase; }
-    .photo-placeholder-label strong { font: italic 400 1.4rem/1.2 var(--serif); }
-    .photo-placeholder-label small { color: var(--muted); font-size: .68rem; line-height: 1.5; }
     .closing-bottom { display: grid; grid-template-columns: 1fr minmax(180px, 255px); align-items: center; gap: 1.2rem; padding: 1.7rem clamp(1.2rem, 5vw, 3rem) 1.25rem; background: var(--ivory); }
     .closing-with-love { margin: 0 0 .25rem; color: var(--sage-deep); font: italic 400 clamp(1.8rem, 4vw, 2.5rem)/1 var(--serif); }
     .closing-names { margin: 0; color: var(--ink); font: 500 clamp(.83rem, 2vw, 1.05rem)/1.5 var(--serif); letter-spacing: .17em; }
@@ -364,7 +358,6 @@
       .gift-grid { grid-template-columns: 1fr; max-width: 540px; }
       .closing-bottom { grid-template-columns: 1fr; gap: .4rem; text-align: center; }
       .closing-logo { width: min(240px, 76vw); justify-self: center; }
-      .closing-photo { min-height: 340px; }
     }
     @media (max-width: 420px) {
       .hero h1 { font-size: clamp(2.9rem, 15vw, 4.1rem); letter-spacing: .08em; }
@@ -901,26 +894,6 @@
           <p class="closing-title" data-en-html="to celebrate<br>with you!" data-id-html="merayakan<br>bersama Anda!">to celebrate<br>with you!</p>
           <p class="closing-heart" aria-hidden="true">♡</p>
         </header>
-        <div class="closing-photo" role="img" aria-label="Illustrated photo placeholder for Widya and Andi" data-en-aria="Illustrated photo placeholder for Widya and Andi" data-id-aria="Ilustrasi placeholder untuk foto Widya dan Andi">
-          <svg class="closing-illustration" viewBox="0 0 1200 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-            <defs>
-              <linearGradient id="final-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e5e1d7"/><stop offset=".72" stop-color="#f2d8b8"/><stop offset="1" stop-color="#e7c8a5"/></linearGradient>
-              <linearGradient id="final-lake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bdc5bb"/><stop offset="1" stop-color="#83918b"/></linearGradient>
-            </defs>
-            <rect width="1200" height="640" fill="url(#final-sky)"/>
-            <circle cx="864" cy="162" r="70" fill="#fff0cf" opacity=".88"/>
-            <g fill="#faf8f4" opacity=".66"><path d="M144 135c9-30 54-32 68-4 24-16 57 1 52 27H127c-10-11-1-24 17-23ZM941 93c8-24 43-26 55-3 19-14 45-1 42 20h-111c-8-9-1-18 14-17Z"/></g>
-            <path d="M0 360c120-99 232-90 360 8 113-91 203-122 335-42 121-114 271-107 505 18v180H0Z" fill="#9da58f" opacity=".72"/>
-            <path d="M0 401c155-65 278-61 418-4 170-67 313-73 463-12 119-49 215-45 319-6v261H0Z" fill="#7f8b7d" opacity=".82"/>
-            <path d="M0 458c203-36 365-24 548 18 221-51 440-40 652 3v161H0Z" fill="url(#final-lake)"/>
-            <g fill="none" stroke="#f4e8d7" stroke-linecap="round" opacity=".56"><path d="M115 501c158-22 252-8 374 17M731 496c126-20 228-13 345 8M333 552c190-21 363-14 525 7" stroke-width="4"/><path d="M75 582c106-13 170-8 259 4M854 557c107-13 191-9 280 5" stroke-width="3"/></g>
-            <g fill="#f5efe4" opacity=".82"><circle cx="125" cy="433" r="6"/><circle cx="142" cy="424" r="4"/><circle cx="110" cy="417" r="4"/><circle cx="1081" cy="448" r="6"/><circle cx="1098" cy="436" r="4"/><circle cx="1064" cy="434" r="4"/></g>
-            <g fill="none" stroke="#606c56" stroke-linecap="round" opacity=".6"><path d="M145 640c20-72 47-111 91-142M1072 640c-16-67-42-105-85-140" stroke-width="3"/><path d="M192 541c-30-4-47-18-53-43 29 3 47 17 53 43ZM211 517c3-28 17-46 43-55-2 30-16 48-43 55ZM1014 548c27-5 47-19 55-45-31 4-49 18-55 45ZM994 518c-4-28-19-45-45-53 3 30 18 47 45 53Z" stroke-width="2"/></g>
-            <g fill="#faf8f4" opacity=".9"><path d="M180 604c0-7 9-10 13-3 4-7 13-4 13 3s-13 15-13 15-13-8-13-15ZM988 591c0-6 8-9 12-3 4-6 12-3 12 3s-12 14-12 14-12-8-12-14Z"/></g>
-            <g fill="#606c56" opacity=".55"><path d="m318 119 4 11 11 4-11 4-4 11-4-11-11-4 11-4ZM1050 270l3 8 8 3-8 3-3 8-3-8-8-3 8-3Z"/></g>
-          </svg>
-          <div class="photo-placeholder-label"><span data-en="Our memories" data-id="Kenangan kami">Kenangan kami</span><strong data-en="A favorite photo will go here" data-id="Foto manis akan hadir di sini">Foto manis akan hadir di sini</strong><small data-en="For now, send us your warmest wishes ♡" data-id="Untuk sekarang, kirimkan doa terbaik dari sini ♡">Untuk sekarang, kirimkan doa terbaik dari sini ♡</small></div>
-        </div>
         <div class="closing-bottom">
           <div class="closing-copy">
             <p class="closing-with-love" data-en="with love" data-id="dengan cinta">with love</p>
