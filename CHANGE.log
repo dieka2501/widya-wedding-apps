@@ -1,5 +1,9 @@
 #changelog
 
+## 2026-12-19
+- Mengoreksi tahun lahir Widya dan Andi menjadi 1996 di tanggal cerita Our Story, termasuk format EN/ID dan atribut tanggal semantik.
+- Memperbarui keterangan palet Dress Code menjadi burgundi, hitam, cokelat hangat, dan beige lembut; menambahkan swatch warna responsif dengan label aksesibel EN/ID.
+
 ## 2026-12-18
 - Menghapus ilustrasi dan kartu placeholder “Our Memories” yang tidak digunakan dari penutup undangan; ucapan “with love” dan logo pasangan tetap ditampilkan.
 - Mengganti tanggal pada footer menjadi Sabtu, 9 Januari 2027 agar sesuai dengan tanggal pernikahan, dengan teks EN/ID yang selaras.

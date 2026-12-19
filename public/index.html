@@ -133,6 +133,13 @@
     .details-row strong { display: block; margin-bottom: .28rem; color: var(--sage-deep); font: italic 500 1.2rem/1.2 var(--serif); }
     .details-row .details-dress-lead { margin: 0 0 .35rem; color: var(--sage-deep); font: italic 500 1.2rem/1.2 var(--serif); }
     .details-row .details-dress-copy + .details-dress-copy { margin-top: .55rem; }
+    .dress-palette { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .4rem; width: min(100%, 360px); margin: .8rem 0 .25rem; }
+    .dress-swatch { display: block; min-height: 2.75rem; border: 1px solid rgba(60,54,48,.12); box-shadow: 0 2px 6px rgba(63,64,56,.08); }
+    .dress-swatch-burgundy { background: #79002f; }
+    .dress-swatch-black { background: #111111; }
+    .dress-swatch-brown { background: #9b7044; }
+    .dress-swatch-beige { background: #d1c4b7; }
+    .dress-palette + .details-dress-copy { margin-top: .4rem; }
     .details-link { display: inline-block; margin: .05rem 0 .35rem; color: var(--sage-deep); font: italic 500 1.18rem/1.2 var(--serif); text-decoration: none; }
     .details-link:hover, .details-link:focus-visible { text-decoration: underline; text-underline-offset: .16em; }
     .details-travel-art { display: flex; align-items: flex-end; justify-content: center; gap: clamp(.8rem, 4vw, 1.5rem); width: min(320px, 100%); margin: .9rem auto .1rem; }
@@ -612,13 +619,13 @@
         <div class="story-journey" role="group" aria-label="The story of Andi and Widya" data-en-aria="The story of Andi and Widya" data-id-aria="Kisah Andi dan Widya">
           <article class="story-chapter story-chapter-birth reveal" style="--delay:0ms">
             <div class="story-copy">
-              <h3 class="story-chapter-title"><time datetime="1997-08-31" data-en="August 31, 1997" data-id="31 Agustus 1997">31 Agustus 1997</time><span aria-hidden="true">-</span><span data-en="Widya’s birth" data-id="Kelahiran Widya">Widya’s birth</span></h3>
+              <h3 class="story-chapter-title"><time datetime="1996-08-31" data-en="August 31, 1996" data-id="31 Agustus 1996">31 Agustus 1996</time><span aria-hidden="true">-</span><span data-en="Widya’s birth" data-id="Kelahiran Widya">Widya’s birth</span></h3>
               <p class="story-chapter-copy" data-en-html="A baby girl named <strong>Christine Widyaningsih</strong> was welcomed into the world by her loving parents, <strong>Bapak Basuki Budi Untoro</strong> and <strong>Ibu Kristiyatmi</strong>." data-id-html="Seorang bayi perempuan bernama <strong>Christine Widyaningsih</strong> lahir dan disambut penuh kasih oleh kedua orang tuanya, <strong>Bapak Basuki Budi Untoro</strong> dan <strong>Ibu Kristiyatmi</strong>.">A baby girl named <strong>Christine Widyaningsih</strong> was welcomed into the world by her loving parents, <strong>Bapak Basuki Budi Untoro</strong> and <strong>Ibu Kristiyatmi</strong>.</p>
             </div>
           </article>
           <article class="story-chapter story-chapter-birth reveal" style="--delay:80ms">
             <div class="story-copy">
-              <h3 class="story-chapter-title"><time datetime="1997-09-19" data-en="September 19, 1997" data-id="19 September 1997">19 September 1997</time><span aria-hidden="true">-</span><span data-en="Andi’s birth" data-id="Kelahiran Andi">Andi’s birth</span></h3>
+              <h3 class="story-chapter-title"><time datetime="1996-09-19" data-en="September 19, 1996" data-id="19 September 1996">19 September 1996</time><span aria-hidden="true">-</span><span data-en="Andi’s birth" data-id="Kelahiran Andi">Andi’s birth</span></h3>
               <p class="story-chapter-copy" data-en-html="Nineteen days later, <strong>Bapak Hari Siswandi</strong> and <strong>Ibu Supriyanti</strong> welcomed their son, <strong>Andi Susilo</strong>." data-id-html="Sembilan belas hari setelah Christine lahir, <strong>Bapak Hari Siswandi</strong> dan <strong>Ibu Supriyanti</strong> menyambut putra mereka, <strong>Andi Susilo</strong>.">Nineteen days later, <strong>Bapak Hari Siswandi</strong> and <strong>Ibu Supriyanti</strong> welcomed their son, <strong>Andi Susilo</strong>.</p>
             </div>
           </article>
@@ -706,7 +713,13 @@
               <div>
                 <h3 data-en="Dress code" data-id="Tema pakaian">Dress code</h3>
                 <p class="details-dress-lead" data-en="Formal attire, with comfort in mind. All colours are welcome!" data-id="Busana formal dengan mengutamakan kenyamanan. Semua warna dipersilakan!">Formal attire, with comfort in mind. All colours are welcome!</p>
-                <p class="details-dress-copy" data-en="For those who wish to complement our wedding palette, we suggest shades of emerald green and red-burgundy." data-id="Bagi yang ingin menyelaraskan busana dengan palet pernikahan kami, kami menyarankan nuansa hijau zamrud dan merah burgundi.">For those who wish to complement our wedding palette, we suggest shades of emerald green and red-burgundy.</p>
+                <p class="details-dress-copy" data-en="For those who wish to complement our wedding palette, we suggest shades of burgundy, black, warm brown, and soft beige." data-id="Bagi yang ingin menyelaraskan busana dengan palet pernikahan kami, kami menyarankan nuansa burgundi, hitam, cokelat hangat, dan beige lembut.">For those who wish to complement our wedding palette, we suggest shades of burgundy, black, warm brown, and soft beige.</p>
+                <div class="dress-palette" role="img" aria-label="Wedding colour palette: burgundy, black, warm brown, and soft beige" data-en-aria="Wedding colour palette: burgundy, black, warm brown, and soft beige" data-id-aria="Palet warna pernikahan: burgundi, hitam, cokelat hangat, dan beige lembut">
+                  <span class="dress-swatch dress-swatch-burgundy" aria-hidden="true"></span>
+                  <span class="dress-swatch dress-swatch-black" aria-hidden="true"></span>
+                  <span class="dress-swatch dress-swatch-brown" aria-hidden="true"></span>
+                  <span class="dress-swatch dress-swatch-beige" aria-hidden="true"></span>
+                </div>
                 <p class="details-dress-copy" data-en="As this is an outdoor celebration, we kindly recommend avoiding stilettos. Comfortable footwear is encouraged!" data-id="Karena perayaan berlangsung di luar ruangan, kami menyarankan untuk menghindari sepatu hak stiletto. Alas kaki yang nyaman lebih disarankan!">As this is an outdoor celebration, we kindly recommend avoiding stilettos. Comfortable footwear is encouraged!</p>
                 <div class="details-dress-art" aria-hidden="true">
                   <img class="details-fish" src="/_assets/ikan_lompat_details.png" alt="" loading="lazy" decoding="async">
